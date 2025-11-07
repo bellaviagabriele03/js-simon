@@ -22,21 +22,61 @@
 <body>
     <h1 class="text-center bg-dark text-light py-4 mb-5">SIMON SAYS</h1>
     <div class="container">
+
+
+        <div class="row" id="roules">
+            <hr>
+            <h2>REGOLE GIOCO</h2>
+            <p><mark>Scopo: indovinare i numeri che dice Simon,</mark> 
+                a inizio gioco verrano mostrati 5 numeri che il giocatore deve ricordare 
+                <span class="text-danger" id="important-role">ma attenzione hai solo 30 secondi per impararli !!!</span> <br>
+                scaduto il tempo il giocatore dovrà scrivere i numeri che ricorda <br>
+                (non preoccuparti non è importante l'ordine di scrittura, ma quanti numeri riesci a ricordare <i class="fa-solid fa-brain fa-bounce"></i>) <br>
+                Buon divertimento <i class="fa-solid fa-face-grin-beam fa-flip"></i>
+            </p>
+            <div class="col-12 d-flex justify-content-center">
+                <!-- BOTTONE PER AVVIARE IL GIOCO -->
+                <button id="start" class="btn btn-danger text-dark"><i class="fa-solid fa-play"></i>Inizia</button>
+            </div>
+            <hr class="mt-2">
+        </div>
+
+
+        <!-- GIOCO EFFETTIVO  -->
+        <div class="row d-none" id="game">
+            <h3 id="counter" class="text-center"></h3>
+            <div class="col-12 d-flex justify-content-evenly" id="colgame">
+                <div>numero</div>
+                <div>numero</div>
+                <div>numero</div>
+                <div>numero</div>
+                <div>numero</div>
+            </div>
+         </div>
+
+
+
+
+
+
+
+        <!-- FINESTRA CHE COMPARE DOPO I NUMERI RANDOM VISUALIZZATI -->
         <form action="" class="d-flex d-none">
             <div class="row">
                 <div class="col-12 d-flex align-items-center flex-column">
                     <label class="form-label " for="numbers"><strong>Inserisci i numeri che ricordi</strong></label>
                     <div><span class="text-subtitle">(l'ordine non è importante)</span></div>
                 </div>
-                <div class="col-12 d-flex justify-content-center mt-3">
-                    <input type="number" id="numbers" class="form-control bg-secondary text-light">
-                    <input type="number" id="numbers" class="form-control bg-secondary text-light">
-                    <input type="number" id="numbers" class="form-control bg-secondary text-light">
-                    <input type="number" id="numbers" class="form-control bg-secondary text-light">
-                    <input type="number" id="numbers" class="form-control bg-secondary text-light">
+                <div class="col-12 d-flex justify-content-between mt-3">
+                    <input type="number" id="numbers1" class="form-control bg-secondary text-light">
+                    <input type="number" id="numbers2" class="form-control bg-secondary text-light">
+                    <input type="number" id="numbers3" class="form-control bg-secondary text-light">
+                    <input type="number" id="numbers4" class="form-control bg-secondary text-light">
+                    <input type="number" id="numbers5" class="form-control bg-secondary text-light">
                 </div>
-                <div class="col-12 mt-3 d-flex justify-content-center">
+                <div class="col-12 mt-3 d-flex justify-content-between">
                     <button class="btn btn-primary" type="submit">Conferma</button>
+                    <p id="finalresult"></p>
                 </div>
             </div>
 
